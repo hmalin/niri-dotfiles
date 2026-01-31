@@ -1,0 +1,13 @@
+[apps-depends]
+obsidian
+vivaldi
+spotify
+discord
+gnome-disk-utility
+gnome-keyring
+github-desktop
+vscode
+zed
+sddm-surgar-candy
+font-firacode
+cava

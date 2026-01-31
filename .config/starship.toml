@@ -1,0 +1,104 @@
+format = """
+[](#2b2d77)\
+$os\
+$username\
+[](bg:#4436f8 fg:#2b2d77)\
+$hostname\
+[](bg:#00c2d1 fg:#4436f8)\
+$directory\
+[](fg:#00c2d1 bg:#1c1e29)\
+$git_branch\
+$git_status\
+[](fg:#1c1e29 bg:none)\
+$jobs\
+$fill\
+$cmd_duration $time
+$character"""
+
+[character]
+success_symbol = "[➜](bold #00ffcc)"
+error_symbol = "[✗](bold #ff4444)"
+vicmd_symbol = "[](bold #ffaa00)"
+
+[time]
+disabled = false
+format = "[$time]($style)"
+time_format = "%H:%M:%S"
+style = "bold #88ccff"
+
+[username]
+show_always = true
+style_user = "bg:#2b2d77 fg:#ffffff"
+style_root = "bg:#2b2d77 fg:#ff5555"
+format = "[ $user ]($style)"
+
+[hostname]
+ssh_only = false
+format = "[ $hostname ]($style)"
+style = "bg:#4436f8 fg:#ffffff"
+
+[directory]
+style = "bg:#00c2d1 fg:#ffffff"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_branch]
+symbol = ""
+style = "bg:#1c1e29 fg:#00ffe0"
+format = '[ $symbol $branch ]($style)'
+
+[git_status]
+style = "bg:#1c1e29 fg:#ffff99"
+format = '[$all_status]($style)'
+disabled = false
+
+[jobs]
+symbol = "⚙"
+style = "bold #ffaa00"
+number_threshold = 1
+format = " [$number $symbol]($style)"
+
+[cmd_duration]
+min_time = 500
+format = "⏱ [$duration](bold #00ffff)"
+
+[os]
+disabled = false
+format = "[ $symbol ]($style)"
+style = "bg:#2b2d77 fg:#ffffff"
+
+[os.symbols]
+Alpine = ""
+Amazon = ""
+Android = ""
+Arch = ""
+CachyOS = ""
+Debian = ""
+Fedora = ""
+Gentoo = ""
+Linux = ""
+Macos = ""
+Manjaro = ""
+Mint = ""
+NixOS = ""
+OpenBSD = ""
+Pop = ""
+Raspbian = ""
+Redhat = ""
+SUSE = ""
+Ubuntu = ""
+Windows = ""
+Unknown = ""
+
+[custom.ansible]
+command = "echo "
+when = '[[ "$PWD" == *"ansible"* || "$(ls *.yml 2>/dev/null)" ]]'
+style = "fg:#ffff00"
+format = "[$output]($style)"
+
+[shell]
+disabled = false
+format = "[$indicator]($style)"
+zsh_indicator = ""
+bash_indicator = ""

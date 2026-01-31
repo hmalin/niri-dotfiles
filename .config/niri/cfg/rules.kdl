@@ -1,0 +1,20 @@
+    window-rule {
+        geometry-corner-radius 20 // Set every window radius to 20
+        clip-to-geometry true
+    }
+
+    layer-rule {
+        match namespace="^noctalia-wallpaper*"
+        place-within-backdrop true
+    }
+
+    window-rule {
+        // This applies to all windows.
+        // It ensures the focus-ring only stays on the outside.
+        draw-border-with-background false
+
+        // Optional: add these to make Kitty look extra sharp
+        match app-id="^kitty$"
+        geometry-corner-radius 12
+        clip-to-geometry true
+    }

@@ -1,0 +1,16 @@
+// ────────────── Output Configuration ──────────────
+// You can run `niri msg outputs` to get the correct name for your displays.
+// You will have to remove "/-" and edit it before it takes effect.
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Outputs
+
+output "DP-1" {
+        mode "3440x1440@99.982" // Set resolution and refresh rate
+        position x=0 y=0
+        scale 1 // No scaling (use 2 for HiDPI)
+}
+output "DP-2" {
+        mode "1920x1200@59.950"
+        position x=3440 y=0
+        transform "270"
+        scale 1
+}
